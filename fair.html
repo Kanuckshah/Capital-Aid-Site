@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Community Fair '26 | Capital Aid</title>
+  <title>2026 Community Fair Recap | Capital Aid</title>
   <meta name="description"
-    content="Register for the FREE Capital Aid Community Back-to-School & Newcomer Family Fair on Sept 19, 2026 at Longfields-Davidson Heights SS, Nepean. Free school supplies, tutoring, pizza & community resources!">
+    content="Recap of the Capital Aid Back-to-School Community Fair in Nepean: ~400 community members, 100+ volunteers, 1,000+ books & supplies distributed, CTV Ottawa feature, and a Letter of Recognition from Prime Minister Mark Carney.">
   <link rel="icon" type="image/x-icon" href="images/Favicon-32x32-photoaidcom-cropped.jpeg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
@@ -24,8 +24,9 @@
       .then(data => { document.getElementById('navbar').innerHTML = data; });
   </script>
 
-  <!-- Hero Section -->
-  <section class="fair-hero">
+  <!-- Hero Section: Event Success Recap -->
+  <section class="fair-hero fair-hero-recap">
+    <div class="fair-hero-photo-bg"></div>
     <div class="fair-hero-bg">
       <div class="fair-orb fair-orb-1"></div>
       <div class="fair-orb fair-orb-2"></div>
@@ -34,122 +35,354 @@
     </div>
 
     <div class="fair-hero-content">
-      <div class="fair-badge">
-        <i class="fas fa-calendar-star"></i> Special Event • Saturday, September 19, 2026
+      <div class="fair-badge fair-badge-gold">
+        <i class="fas fa-award"></i> Event Recap • September 19, 2026 • Recognized by Prime Minister Mark Carney
       </div>
       <h1 class="fair-hero-title">
-        Capital Aid Community <br>
-        <span class="fair-accent">Back-to-School & Newcomer Family Fair</span>
+        Back-to-School Community Fair: <br>
+        <span class="fair-accent">A Landmark Success</span>
       </h1>
       <p class="fair-hero-subtitle">
-        Empowering Students | Supporting Newcomers | Building Stronger Communities
+        Thank you to the nearly 400 community members, 300+ families, 100+ volunteers, sponsors, and partners who came together at Longfields-Davidson Heights SS for an unforgettable afternoon of learning, connection, and giving back.
       </p>
 
-      <!-- Countdown Timer -->
-      <div class="fair-countdown-container">
-        <span class="fair-countdown-label"><i class="fas fa-clock"></i> Event Countdown</span>
-        <div class="fair-countdown" id="eventCountdown">
-          <div class="countdown-unit">
-            <span class="countdown-number" id="cd-days">00</span>
-            <span class="countdown-text">Days</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number" id="cd-hours">00</span>
-            <span class="countdown-text">Hours</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number" id="cd-mins">00</span>
-            <span class="countdown-text">Mins</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number" id="cd-secs">00</span>
-            <span class="countdown-text">Secs</span>
-          </div>
+      <!-- Impact Metrics -->
+      <div class="fair-stats-grid">
+        <div class="fair-stat-card">
+          <span class="fair-stat-number">~400</span>
+          <span class="fair-stat-label">Community Members</span>
+          <span class="fair-stat-sub">300+ families welcomed</span>
+        </div>
+        <div class="fair-stat-card">
+          <span class="fair-stat-number">100+</span>
+          <span class="fair-stat-label">Volunteers On Site</span>
+          <span class="fair-stat-sub">100% youth-led impact</span>
+        </div>
+        <div class="fair-stat-card">
+          <span class="fair-stat-number">1,000+</span>
+          <span class="fair-stat-label">Books &amp; Supplies</span>
+          <span class="fair-stat-sub">Backpacks &amp; starter packs</span>
+        </div>
+        <div class="fair-stat-card">
+          <span class="fair-stat-number">15,000+</span>
+          <span class="fair-stat-label">Tutoring Hours</span>
+          <span class="fair-stat-sub">50+ tutors across Ontario</span>
         </div>
       </div>
 
       <div class="fair-btn-group">
-        <a href="#register" class="fair-btn fair-btn-primary">
-          <i class="fas fa-pen-to-square"></i> Register Free Now
+        <a href="#recognition" class="fair-btn fair-btn-primary">
+          <i class="fas fa-landmark"></i> PM Recognition Letter
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=149%20Berrigan%20Dr%2C%20Nepean%2C%20ON%20K2J%205C1"
-          target="_blank" class="fair-btn fair-btn-secondary">
-          <i class="fas fa-map-location-dot"></i> Get Map Directions
+        <a href="#gallery" class="fair-btn fair-btn-secondary">
+          <i class="fas fa-images"></i> View Event Photos
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Event Quick Details -->
-  <section class="fair-section">
+  <!-- Prime Minister Recognition Spotlight -->
+  <section class="fair-section" id="recognition">
     <div class="fair-container">
       <div class="fair-section-header">
-        <span class="fair-section-tag">Key Information</span>
-        <h2 class="fair-section-title">📍 Event Details</h2>
-        <p class="fair-section-subtitle">Join us for an inspiring afternoon dedicated to equipping students and newcomer
-          families for a successful school year!</p>
+        <span class="fair-section-tag">Historic Milestone</span>
+        <h2 class="fair-section-title">🇨🇦 Letter of Recognition from the Prime Minister</h2>
+        <p class="fair-section-subtitle">
+          A proud moment for every student, tutor, volunteer, sponsor, and family who helped build Capital Aid.
+        </p>
       </div>
 
-      <div class="fair-details-grid">
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-calendar-day"></i></div>
-          <div class="fair-detail-content">
-            <h4>Date</h4>
-            <p>Saturday, September 19, 2026</p>
-          </div>
+      <div class="pm-recognition-card">
+        <div class="pm-letter-frame" data-lightbox-src="images/fair/pm-recognition-letter.jpg"
+          data-lightbox-caption="Official Bilingual Letter of Recognition from the Right Honourable Mark Carney, Prime Minister of Canada and MP for Nepean.">
+          <img src="images/fair/pm-recognition-letter.jpg"
+            alt="Letter of Recognition from Prime Minister Mark Carney to Capital Aid">
+          <span class="pm-letter-zoom-badge"><i class="fas fa-expand"></i> Click to Read Full Letter</span>
         </div>
 
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-clock"></i></div>
-          <div class="fair-detail-content">
-            <h4>Time</h4>
-            <p>1:00 PM – 4:00 PM EST</p>
-          </div>
-        </div>
-
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-school"></i></div>
-          <div class="fair-detail-content">
-            <h4>Location</h4>
-            <p>Longfields-Davidson Heights SS (LDHSS)</p>
-          </div>
-        </div>
-
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <div class="fair-detail-content">
-            <h4>Address</h4>
-            <p><a
-                href="https://www.google.com/maps/search/?api=1&query=149%20Berrigan%20Dr%2C%20Nepean%2C%20ON%20K2J%205C1"
-                target="_blank">149 Berrigan Dr, Nepean, ON &rarr;</a></p>
-          </div>
-        </div>
-
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-users-line"></i></div>
-          <div class="fair-detail-content">
-            <h4>Audience</h4>
-            <p>Students, Parents & Newcomer Families</p>
-          </div>
-        </div>
-
-        <div class="fair-detail-card">
-          <div class="fair-detail-icon"><i class="fas fa-ticket-simple"></i></div>
-          <div class="fair-detail-content">
-            <h4>Admission</h4>
-            <p><strong style="color:#2ec4b6;">100% FREE</strong> (No Registration Required)</p>
+        <div>
+          <span class="pm-recognition-tag"><i class="fas fa-award"></i> Office of the Prime Minister of Canada</span>
+          <h3 class="pm-recognition-title">Honoured by the Rt. Hon. Mark Carney</h3>
+          <p class="pm-recognition-desc">
+            Following the Back-to-School Community Fair, Capital Aid received an official bilingual Letter of Recognition from Prime Minister Mark Carney, Member of Parliament for Nepean, acknowledging our work empowering Canadian youth, newcomers, and international students.
+          </p>
+          <blockquote class="pm-quote-box">
+            “As a proud Nepean-based, youth-led non-profit organisation dedicated to supporting immigrant and international students, Capital Aid is an inspiring example of the meaningful contributions that young people can make to our community... I commend you for creating accessible spaces that strengthen our community by assisting newcomers and students access the tools and community they need to succeed.”
+          </blockquote>
+          <div class="pm-pills">
+            <span class="pm-pill"><i class="fas fa-users"></i> 100+ Volunteers Recognized</span>
+            <span class="pm-pill"><i class="fas fa-clock"></i> 20,000+ Mentorship Hours Noted</span>
+            <span class="pm-pill"><i class="fas fa-map-marker-alt"></i> Ottawa &amp; GTA Impact</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Sponsors & Partners Infinite Rolling Ticker -->
+  <!-- What Happened at the Fair -->
+  <section class="fair-section fair-section-alt" id="highlights">
+    <div class="fair-container">
+      <div class="fair-section-header">
+        <span class="fair-section-tag">Afternoon Highlights</span>
+        <h2 class="fair-section-title">🌟 What We Accomplished Together</h2>
+        <p class="fair-section-subtitle">
+          Hosted at Longfields-Davidson Heights Secondary School in Nepean, the fair brought education, mentorship, and community resources together under one roof.
+        </p>
+      </div>
+
+      <div class="fair-expect-grid">
+        <div class="expect-card">
+          <span class="expect-icon">🎒</span>
+          <h3 class="expect-title">1,000+ Books &amp; School Starter Packs</h3>
+          <p class="expect-desc">
+            Families picked up free backpacks, books, notebooks, and essential school supplies so students could walk into the school year confident and prepared.
+          </p>
+        </div>
+
+        <div class="expect-card">
+          <span class="expect-icon">🤖</span>
+          <h3 class="expect-title">Robotics Demos &amp; STEM Activities</h3>
+          <p class="expect-desc">
+            Live robotics demonstrations with Aloucs Robotics and interactive STEM stations gave students hands-on exposure to engineering and problem-solving.
+          </p>
+        </div>
+
+        <div class="expect-card">
+          <span class="expect-icon">🎓</span>
+          <h3 class="expect-title">University &amp; Community Partner Hub</h3>
+          <p class="expect-desc">
+            Representatives from the University of Ottawa, Carleton University, YNRA @ CHEO, LitSpark Youth, Thius Canada Inc., and Royal Ottawa Sports connected directly with youth and parents.
+          </p>
+        </div>
+
+        <div class="expect-card">
+          <span class="expect-icon">📚</span>
+          <h3 class="expect-title">Free Peer Tutoring Registration</h3>
+          <p class="expect-desc">
+            Students signed up on site for Capital Aid’s free 1-on-1 peer tutoring and mentorship network—now supporting 150+ students across Ontario with 50+ active tutors.
+          </p>
+        </div>
+
+        <div class="expect-card">
+          <span class="expect-icon">🍕</span>
+          <h3 class="expect-title">Complimentary Pizza &amp; Hospitality</h3>
+          <p class="expect-desc">
+            Hot pizza generously provided by Papa Johns kept families, kids, and volunteers energized throughout the afternoon.
+          </p>
+        </div>
+
+        <div class="expect-card">
+          <span class="expect-icon">📺</span>
+          <h3 class="expect-title">CTV Your Morning Ottawa Feature</h3>
+          <p class="expect-desc">
+            We were honoured to join Melissa Lamb on CTV Your Morning Ottawa and CTV News to share Capital Aid’s story and invite families across the city.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="fair-section" id="gallery">
+    <div class="fair-container">
+      <div class="fair-section-header">
+        <span class="fair-section-tag">Photo Gallery</span>
+        <h2 class="fair-section-title">📸 Moments From the Fair</h2>
+        <p class="fair-section-subtitle">
+          Click any photo to view it full-size. Thank you to everyone who showed up, volunteered, and made the day unforgettable.
+        </p>
+      </div>
+
+      <div class="fair-gallery-grid">
+        <div class="gallery-card gallery-card-featured"
+          data-lightbox-src="images/fair/volunteers-group.jpg"
+          data-lightbox-caption="Over 100 volunteers and the Capital Aid executive team coming together at Longfields-Davidson Heights SS.">
+          <img src="images/fair/volunteers-group.jpg"
+            alt="Group photo of over 100 Capital Aid volunteers and executive team at the Community Fair">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">100+ Volunteers Strong</span>
+            <p class="gallery-caption-text">Our incredible volunteer team and student leaders who powered the entire Back-to-School Community Fair.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/families-backpacks.jpg"
+          data-lightbox-caption="Families and young students trying on their free backpacks and chatting with volunteers.">
+          <img src="images/fair/families-backpacks.jpg"
+            alt="Students and parents with free backpacks interacting with Capital Aid volunteers">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">Back-to-School Ready</span>
+            <p class="gallery-caption-text">Students with their new backpacks connecting with volunteers in the main hall.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/supplies-table.jpg"
+          data-lightbox-caption="1,000+ free books, backpacks, notebooks, and school supplies distributed to local families.">
+          <img src="images/fair/supplies-table.jpg"
+            alt="Volunteers handing out backpacks and school supplies at the distribution tables">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">1,000+ Items Distributed</span>
+            <p class="gallery-caption-text">Free backpacks, books, and starter packs going directly to students.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/university-booths.jpg"
+          data-lightbox-caption="Representatives from the University of Ottawa and Carleton University advising local students and families.">
+          <img src="images/fair/university-booths.jpg"
+            alt="University of Ottawa and Carleton University representatives speaking with fair attendees">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">University Partners</span>
+            <p class="gallery-caption-text">uOttawa and Carleton University booths helping students explore post-secondary pathways.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/banners-reading.jpg"
+          data-lightbox-caption="A family reading together beside Capital Aid’s Back-to-School Community Fair and Sponsor banners.">
+          <img src="images/fair/banners-reading.jpg"
+            alt="Parent and child reading a book beside Capital Aid Community Fair banners">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">Connect • Learn • Succeed</span>
+            <p class="gallery-caption-text">Families exploring free books right alongside our impact and sponsor banners.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/cafeteria-crowd.jpg"
+          data-lightbox-caption="Nearly 400 community members filling the fair space for tutoring sign-ups, books, and STEM activities.">
+          <img src="images/fair/cafeteria-crowd.jpg"
+            alt="Busy fair hall filled with community members, families, and volunteers">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">~400 Community Members</span>
+            <p class="gallery-caption-text">A lively afternoon of tutoring sign-ups, activities, and community connection.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card"
+          data-lightbox-src="images/fair/atrium-banner.jpg"
+          data-lightbox-caption="Capital Aid banner hanging beneath the international flags in the Longfields-Davidson Heights SS atrium.">
+          <img src="images/fair/atrium-banner.jpg"
+            alt="Capital Aid banner hanging in the atrium of Longfields-Davidson Heights SS">
+          <div class="gallery-caption-overlay">
+            <span class="gallery-caption-tag">Longfields-Davidson Heights SS</span>
+            <p class="gallery-caption-text">Welcoming newcomer and Ottawa families beneath the international flags at LDHSS.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Co-Founders' Reflections -->
+  <section class="fair-section fair-section-alt">
+    <div class="fair-container">
+      <div class="fair-section-header">
+        <span class="fair-section-tag">Words From Leadership</span>
+        <h2 class="fair-section-title">💬 Reflections From Our Co-Founders</h2>
+        <p class="fair-section-subtitle">
+          What began as a small high-school tutoring initiative has grown into a youth-led movement across Ontario.
+        </p>
+      </div>
+
+      <div class="founders-quotes-grid">
+        <div class="founder-quote-card">
+          <div>
+            <i class="fas fa-quote-left founder-quote-mark"></i>
+            <p class="founder-quote-text">
+              “What started as a small tutoring initiative has grown into a community that has delivered 15,000+ hours of free peer tutoring and mentorship to 300+ families, supported by a network of 100+ volunteers. Seeing 1,000+ books and school supplies reach students at our fair—and receiving recognition from Prime Minister Mark Carney—makes every hour behind the scenes worth it.”
+            </p>
+          </div>
+          <div class="founder-quote-footer">
+            <img src="images/Audrib-headshot.jpg" alt="Audrib Amin" class="founder-avatar">
+            <div class="founder-meta">
+              <h4>Audrib Amin</h4>
+              <span>Co-Founder &amp; CEO</span>
+            </div>
+            <a href="https://www.linkedin.com/in/audrib-amin-73478335a/" target="_blank" class="founder-linkedin-link"
+              aria-label="Audrib Amin LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="founder-quote-card">
+          <div>
+            <i class="fas fa-quote-left founder-quote-mark"></i>
+            <p class="founder-quote-text">
+              “When we first co-founded Capital Aid, our goal was simply to make educational opportunities more accessible to immigrant and newcomer students who might otherwise face barriers to academic support. Bringing together nearly 400 community members and 100+ volunteers—and seeing our work make a tangible difference in families’ lives—is something I’ll always be proud of.”
+            </p>
+          </div>
+          <div class="founder-quote-footer">
+            <img src="images/Matteo-head-5.png" alt="Matteo Maina" class="founder-avatar">
+            <div class="founder-meta">
+              <h4>Matteo Maina</h4>
+              <span>Co-Founder &amp; Chief of Communications</span>
+            </div>
+            <a href="https://www.linkedin.com/in/matteo-maina/" target="_blank" class="founder-linkedin-link"
+              aria-label="Matteo Maina LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="founder-quote-card">
+          <div>
+            <i class="fas fa-quote-left founder-quote-mark"></i>
+            <p class="founder-quote-text">
+              “From being featured on CTV Ottawa’s Your Morning, to welcoming representatives from uOttawa and Carleton, to robotics demos and free starter packs, it was incredible to see an idea we worked toward for so long become a reality. Recognition from the Prime Minister reinforces the difference that youth-led initiatives can make in our communities.”
+            </p>
+          </div>
+          <div class="founder-quote-footer">
+            <img src="images/Kanuck-headshot.png" alt="Kanuck Shah" class="founder-avatar">
+            <div class="founder-meta">
+              <h4>Kanuck Shah</h4>
+              <span>Co-Founder &amp; Chief of Technology</span>
+            </div>
+            <a href="https://www.linkedin.com/in/kanuck-shah/" target="_blank" class="founder-linkedin-link"
+              aria-label="Kanuck Shah LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTV News Segment Section -->
+  <section class="fair-section">
+    <div class="fair-container">
+      <div class="fair-ctv-card">
+        <div class="ctv-video-wrap">
+          <iframe src="https://www.youtube.com/embed/Hw9QWYkR8i8"
+            title="Ottawa students help newcomer families thrive - CTV News Capital Aid Feature"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="ctv-content">
+          <span class="ctv-tag"><i class="fas fa-tv"></i> Media Spotlight</span>
+          <h3 class="ctv-title">📺 Featured on CTV News &amp; Your Morning Ottawa</h3>
+          <p class="ctv-desc">
+            A huge thank you to <strong>CTV News</strong>, <strong>CTV Your Morning Ottawa</strong>, and host <strong>Melissa Lamb</strong> for welcoming our team to share Capital Aid’s mission and showcase our Back-to-School Community Fair across the Ottawa community.
+          </p>
+          <div>
+            <a href="https://www.youtube.com/watch?v=Hw9QWYkR8i8" target="_blank" class="fair-btn fair-btn-primary"
+              style="padding:0.7rem 1.4rem; font-size:0.9rem;">
+              <i class="fab fa-youtube"></i> Watch Feature on YouTube &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors & Partners Rolling Ticker + Full Acknowledgments -->
   <section class="fair-sponsors-ticker-section">
     <div class="fair-container">
       <div class="sponsors-ticker-header">
         <span class="sponsors-ticker-tag"><i class="fas fa-hand-holding-heart"></i> Community Support</span>
-        <h3 class="sponsors-ticker-title">Thanks to Our Sponsors & Partners</h3>
+        <h3 class="sponsors-ticker-title">Thank You to Our Sponsors &amp; Partners</h3>
       </div>
     </div>
 
@@ -158,8 +391,7 @@
         <!-- Set 1 -->
         <div class="sponsor-logo-card"><img src="images/sponsors/cheo.png" alt="CHEO Foundation"
             class="sponsor-logo-img"></div>
-        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="CHEO Foundation"
-            class="sponsor-logo-img"></div>
+        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="YNRA" class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/papajohns.png" alt="Papa John's Pizza"
             class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/cxj-realestate.png" alt="CXJ Real Estate"
@@ -179,8 +411,7 @@
         <!-- Set 2 -->
         <div class="sponsor-logo-card"><img src="images/sponsors/cheo.png" alt="CHEO Foundation"
             class="sponsor-logo-img"></div>
-        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="CHEO Foundation"
-            class="sponsor-logo-img"></div>
+        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="YNRA" class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/papajohns.png" alt="Papa John's Pizza"
             class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/cxj-realestate.png" alt="CXJ Real Estate"
@@ -200,8 +431,7 @@
         <!-- Set 3 -->
         <div class="sponsor-logo-card"><img src="images/sponsors/cheo.png" alt="CHEO Foundation"
             class="sponsor-logo-img"></div>
-        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="CHEO Foundation"
-            class="sponsor-logo-img"></div>
+        <div class="sponsor-logo-card"><img src="images/sponsors/ynra.png" alt="YNRA" class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/papajohns.png" alt="Papa John's Pizza"
             class="sponsor-logo-img"></div>
         <div class="sponsor-logo-card"><img src="images/sponsors/cxj-realestate.png" alt="CXJ Real Estate"
@@ -239,168 +469,82 @@
             class="sponsor-logo-img"></div>
       </div>
     </div>
-  </section>
 
-  <!-- Event Registration Perks & Giveaways Section -->
-  <section class="fair-section fair-section-alt">
     <div class="fair-container">
-      <div class="fair-perks-box">
-        <div class="perks-header">
-          <span class="perks-tag"><i class="fas fa-gift"></i> Exclusive Attendee Benefits</span>
-          <h3 class="perks-title">🎁 Free Registration Unlocks Event Perks & Giveaways!</h3>
-          <p class="perks-subtitle">
-            Registering in advance guarantees your access to free event kits, raffle entries, pizza passes, and priority
-            tutoring sign-ups.
-          </p>
+      <div class="gratitude-grid">
+        <div class="gratitude-card">
+          <h4><i class="fas fa-handshake"></i> Generous Sponsors</h4>
+          <div class="gratitude-pills">
+            <span class="gratitude-pill">Tangerine Family Dentistry</span>
+            <span class="gratitude-pill">Lighthouse Immigration Law PC</span>
+            <span class="gratitude-pill">Kelly Santini LLP</span>
+            <span class="gratitude-pill">Marwah Law</span>
+            <span class="gratitude-pill">Bhramba Kullur (BK Law)</span>
+            <span class="gratitude-pill">Lucy Lu (CXJ Real Estate)</span>
+            <span class="gratitude-pill">Papa Johns</span>
+          </div>
         </div>
 
-        <div class="perks-grid">
-          <div class="perk-card">
-            <span class="perk-icon">🎒</span>
-            <h4>Free School Supply Kit</h4>
-            <p>Backpacks, notebooks, pens, and essential learning gear for students.</p>
+        <div class="gratitude-card">
+          <h4><i class="fas fa-users"></i> Community Partners</h4>
+          <div class="gratitude-pills">
+            <span class="gratitude-pill">University of Ottawa</span>
+            <span class="gratitude-pill">Carleton University</span>
+            <span class="gratitude-pill">YNRA @ CHEO</span>
+            <span class="gratitude-pill">LitSpark Youth</span>
+            <span class="gratitude-pill">Thius Canada Inc.</span>
+            <span class="gratitude-pill">Royal Ottawa Sports</span>
+            <span class="gratitude-pill">Aloucs Robotics</span>
           </div>
-          <div class="perk-card">
-            <span class="perk-icon">🍕</span>
-            <h4>Free Hot Pizza & Drink Pass</h4>
-            <p>Complimentary pizza and refreshments for all registered attendees.</p>
-          </div>
-          <div class="perk-card">
-            <span class="perk-icon">🎟️</span>
-            <h4>Raffle & Door Prize Entry</h4>
-            <p>Automatically entered to win tech gadgets, gift cards, and giveaways!</p>
-          </div>
-          <div class="perk-card">
-            <span class="perk-icon">📚</span>
-            <h4>Priority Tutoring Sign-Up</h4>
-            <p>First access to reserve free 1-on-1 peer tutoring for the school year.</p>
+        </div>
+
+        <div class="gratitude-card">
+          <h4><i class="fas fa-bullhorn"></i> Recognition &amp; Media</h4>
+          <div class="gratitude-pills">
+            <span class="gratitude-pill">Prime Minister Mark Carney</span>
+            <span class="gratitude-pill">CTV Your Morning Ottawa</span>
+            <span class="gratitude-pill">Melissa Lamb (CTV)</span>
+            <span class="gratitude-pill">CTV News Ottawa</span>
+            <span class="gratitude-pill">Longfields-Davidson Heights SS</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- What to Expect -->
-  <section class="fair-section fair-section-alt">
-    <div class="fair-container">
-      <div class="fair-section-header">
-        <span class="fair-section-tag">Highlights & Experiences</span>
-        <h2 class="fair-section-title">🌟 What to Expect</h2>
-        <p class="fair-section-subtitle">Discover everything we have prepared for local youth, parents, and community
-          members.</p>
-      </div>
-
-      <div class="fair-expect-grid">
-        <div class="expect-card">
-          <span class="expect-icon">🎒</span>
-          <h3 class="expect-title">Free Backpacks & School Supplies</h3>
-          <p class="expect-desc">Essential learning gear and school kits distributed directly to local youth and
-            newcomer families to kickstart academic success.</p>
-        </div>
-
-        <div class="expect-card">
-          <span class="expect-icon">📚</span>
-          <h3 class="expect-title">1-on-1 Academic Support & Tutoring</h3>
-          <p class="expect-desc">Direct sign-ups for Capital Aid’s free peer tutoring, post-secondary guidance, and
-            personalized youth mentorship programs.</p>
-        </div>
-
-        <div class="expect-card">
-          <span class="expect-icon">🏢</span>
-          <h3 class="expect-title">Community Partner Hub</h3>
-          <p class="expect-desc">Interactive booths hosted by local community organizations including CHEO YNRA, and
-            representatives from Prime Minister Mark Carney’s Office.</p>
-        </div>
-
-
-
-        <div class="expect-card">
-          <span class="expect-icon">🎮</span>
-          <h3 class="expect-title">Interactive Youth Activities</h3>
-          <p class="expect-desc">Engaging games, fun competitions, student leadership networking, and prizes throughout
-            the afternoon.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTV News Segment Section -->
-  <section class="fair-section">
-    <div class="fair-container">
-      <div class="fair-ctv-card">
-        <div class="ctv-video-wrap">
-          <iframe src="https://www.youtube.com/embed/Hw9QWYkR8i8"
-            title="Ottawa students help newcomer families thrive - CTV News Capital Aid Feature"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
-        </div>
-        <div class="ctv-content">
-          <span class="ctv-tag"><i class="fas fa-tv"></i> Media Spotlight</span>
-          <h3 class="ctv-title">📺 As Seen on CTV News!</h3>
-          <p class="ctv-desc">
-            Capital Aid was recently featured on <strong>CTV News</strong> for our impact in providing accessible,
-            high-quality academic mentorship to newcomer youth across Ottawa.
-          </p>
-          <div>
-            <a href="https://www.youtube.com/watch?v=Hw9QWYkR8i8" target="_blank" class="fair-btn fair-btn-primary"
-              style="padding:0.7rem 1.4rem; font-size:0.9rem;">
-              <i class="fab fa-youtube"></i> Watch on YouTube &rarr;
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sponsorship & Partnership Section -->
+  <!-- What's Next / Stay Involved CTA -->
   <section class="fair-section fair-section-alt">
     <div class="fair-container">
       <div class="fair-sponsor-box">
-        <h3 class="sponsor-title">🤝 Sponsorship & Partnership Opportunities</h3>
+        <h3 class="sponsor-title">🚀 Join What’s Next for Capital Aid</h3>
         <p class="sponsor-desc">
-          Are you a local business or community organization looking to make a lasting impact? We are actively seeking
-          sponsors, partners, and local vendors to collaborate with us for this event and future youth empowerment
-          programs.
+          The Community Fair was just one chapter. Whether you are a student looking for free 1-on-1 tutoring, a high schooler ready to volunteer as a peer tutor, or an organization wanting to support our next community initiative, we would love to connect.
         </p>
         <div class="sponsor-contact-items">
+          <a href="tutors.html" class="sponsor-contact-pill" style="background: var(--fair-gradient); border:none;">
+            <i class="fas fa-book-open"></i> Find a Free Tutor &rarr;
+          </a>
+          <a href="signup.html" class="sponsor-contact-pill">
+            <i class="fas fa-chalkboard-teacher"></i> Become a Volunteer Tutor
+          </a>
           <a href="mailto:capitalaidott@gmail.com" class="sponsor-contact-pill">
-            <i class="fas fa-envelope"></i> capitalaidott@gmail.com
-          </a>
-          <a href="tel:6134077321" class="sponsor-contact-pill">
-            <i class="fas fa-phone"></i> (613) 407-7321
-          </a>
-          <a href="#register" class="sponsor-contact-pill" style="background: var(--fair-gradient); border:none;">
-            <i class="fas fa-handshake"></i> Become a Partner / Sponsor &rarr;
+            <i class="fas fa-envelope"></i> Partner With Us (capitalaidott@gmail.com)
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Registration Form Section (Google Form Space) -->
-  <section class="fair-section" id="register">
-    <div class="fair-container">
-      <div class="fair-form-card">
-        <div class="fair-form-header">
-          <h3><i class="fas fa-id-card"></i> Capital Aid Community Fair</h3>
-          <p style="color:var(--fair-gold); font-weight:700; margin-bottom:0.4rem;">Attendee & Partner Registration</p>
-          <p>
-            Register for the FREE Capital Aid Community Back-to-School & Newcomer Family Fair on Sept 19, 2026 (1:00 PM
-            - 4:00 PM) at Longfields-Davidson Heights SS. Free school supplies, tutoring support, pizza, games, and
-            community resources!
-          </p>
-        </div>
-
-        <div class="fair-form-iframe-wrap">
-          <iframe
-            src="https://docs.google.com/forms/d/e/1FAIpQLSeNhuGYv6JuggwfgemzRL-Wl59czrkaZeO6-f0e9KnIy0OZVg/viewform"
-            width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0"
-            title="Capital Aid Community Fair Registration Form" loading="lazy">Loading registration form…</iframe>
-        </div>
-      </div>
+  <!-- Photo Lightbox Modal -->
+  <div class="fair-lightbox" id="fairLightbox" role="dialog" aria-modal="true" aria-label="Community Fair Photo Viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close viewer"><i class="fas fa-times"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-inner">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
     </div>
-  </section>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+  </div>
 
   <!-- FLOATING CORNER PIP VIDEO WIDGET -->
   <div class="pip-video-widget" id="pipVideoWidget">
@@ -437,6 +581,54 @@
   </script>
 
   <script src="JS/Script.js"></script>
+  <script>
+    (function () {
+      const triggers = Array.from(document.querySelectorAll('[data-lightbox-src]'));
+      const lightbox = document.getElementById('fairLightbox');
+      const img = document.getElementById('lightboxImg');
+      const caption = document.getElementById('lightboxCaption');
+      const closeBtn = document.getElementById('lightboxClose');
+      const prevBtn = document.getElementById('lightboxPrev');
+      const nextBtn = document.getElementById('lightboxNext');
+      if (!triggers.length || !lightbox) return;
+
+      let currentIndex = 0;
+
+      function showAt(index) {
+        currentIndex = (index + triggers.length) % triggers.length;
+        const item = triggers[currentIndex];
+        img.src = item.getAttribute('data-lightbox-src');
+        img.alt = item.querySelector('img')?.alt || '';
+        caption.textContent = item.getAttribute('data-lightbox-caption') || '';
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function close() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      triggers.forEach((el, idx) => {
+        el.addEventListener('click', () => showAt(idx));
+      });
+
+      closeBtn.addEventListener('click', close);
+      prevBtn.addEventListener('click', () => showAt(currentIndex - 1));
+      nextBtn.addEventListener('click', () => showAt(currentIndex + 1));
+
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) close();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') showAt(currentIndex - 1);
+        if (e.key === 'ArrowRight') showAt(currentIndex + 1);
+      });
+    })();
+  </script>
 </body>
 
 </html>
